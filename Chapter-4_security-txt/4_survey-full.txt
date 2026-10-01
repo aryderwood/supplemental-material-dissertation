@@ -1,0 +1,174 @@
+------------ Welcome ------------
+
+Welcome!
+We would like to thank you for your willingness to participate in the online survey “Perception of providing security contact information” conducted by the Institute of Applied Informatics and Formal Description Methods (AIFB) at the Karlsruhe Institute of Technology (KIT), the university in Karlsruhe, Germany.
+
+The aim of our research project is to identify when and why domain owners do not provide a security.txt or similar contact information to a technical / security contact. Within our survey, we want to identify reasons for non-adoption, as well as reasons that hinder or delay adoption. We will ask you a few questions about this in the following.
+
+Your perspective is very valuable to us, as it helps us pinpoint specific issues that we need to take into account when developing recommendations and awareness materials.
+
+The survey will take about 5 minutes to complete.
+
+If you continue with the survey, we will first inform you about the processing of your personal data. You will then be directed to the questions.
+
+If you have any questions or comments about the study or the processing of your data, you can contact the person responsible for the study: anne.hennig@kit.edu
+
+
+------------ Data Protection Information ------------
+
+
+Data protection information
+
+In our study, we are investigating reasons why contact information for a technical / security contact, e.g., in a security.txt, is not provided for your domain. The goal of our study is to identify reasons for non-adoption and develop recommendations based on your feedback. In the following, we provide information about data protection.
+
+Participation in the survey is voluntary. The survey is anonymous.
+
+We will not collect any personal data such as gender, age, etc. Demographic data is solely collected in the context of your business’s demographics, e.g., size and sector of your business.
+
+No attempts will be made to use the information you provide to identify specific individuals. The collected data will only be used for research purposes as stated in this informed consent. The results will be published exclusively in anonymized and aggregated form (in tables and/or graphs), so that it will not be possible to identify individual persons.
+
+Please do not enter any personal data, including that of third parties (e.g., any external service partners, customers, or other business partners), in the free text fields.
+
+You will not be exposed to any risk greater than that experienced in everyday life. You have the right to refuse or withdraw your consent and leave the study at any time without having to provide a reason. You will not face any disadvantages if consent is refused or withdrawn.
+
+Declaration of Consent
+I hereby confirm that I am over 18 years of age and have read and taken note of the above information. I have been informed about the purpose of the study and the processing of my responses. I consent to their processing as described above with my confirmation.
+
+The granting of consent is voluntary. There are no disadvantages if consent is refused or withdrawn. Consent can be withdrawn with effect for the future by terminating the survey via the “Leave and delete my data” button or by closing the browser window at any time during the survey. Effect for the future means that the withdrawal of consent does not affect the lawfulness of processing the data based on consent before its withdrawal.
+
+Your answers can only be excluded from the data analysis until the survey has been submitted. After that, we cannot match your data to your person anymore. Depending on how you terminate the survey – if you asked us to delete your data or not – we might include some of your answers that you have provided up to this point in our analysis. Following the recommendation of the DFG (Recommendation 7, Safeguarding good scientific practice), all completed and anonymized survey data and research results collected as part of the research project will be stored for up to ten years.
+
+* I have read the informed consent and agree to participate in this study. --> (Q1)
+
+* I do not want to participate in this survey --> (end_dropout)
+
+
+------------ Questions ------------ 
+
+
+(Q1) Have you heard about security.txt before? (single choice)
+
+* Yes --> (Q1.1)
+* No --> (Q1.2)
+
+(Q1.1) On what occasion did you hear about security.txt?  (open text) --> (Q2)
+
+(Q1.2) Informational Text
+
+Security.txt is a standardized text file placed at /.well-known/ security.txt or /.security.txt on a website to provide clearly defined, machine-readable contact information and guidelines that security researchers can use to report vulnerabilities. 
+
+This improves the communication between security researchers and companies. 
+
+It provides ethical hackers with easy-to-understand information on how to disclose security issues. The file helps companies efficiently receive and manage vulnerability reports, which can reduce the number of unaddressed security vulnerabilities. --> (Q2)
+
+(Q2) Implementing security.txt is important for security researchers to contact you in case security vulnerabilities were found related to your domain or your network. 
+
+Have you already implemented or are you planning to implement security.txt for your domain? (single choice)
+
+* Yes, I’m planning to implement --> (Q3.1)
+* No, I’m not planning to implement --> (Q4.1)
+* Already implemented --> (Q5.1)
+* I provide contact information in other forms (please specify) --> (Q6)
+
+(Q3.1) What is your timeline for the implementation? (open text)
+
+(Q3.2) Why did you decide to implement a security.txt? (open text)
+
+(Q3.3) What are your greatest concerns when implementing a security.txt? (open text)
+
+(Q3.4) What benefits do you expect when implementing a security.txt? (open text) --> (Q6) 
+
+(Q4.1) Why did you decide not to implement a security.txt? (open text)
+
+(Q4.2) What are your greatest concerns that hinder you to implement a security.txt? (open text)
+
+(Q4.3) What would you need in order to be motivated to implement a security.txt? (open text)
+
+(Q4.4) Can you think of any benefits which you could expect when implementing a security.txt? (open text) --> (Q6)
+
+(Q5.1) Why did you decide to implement a security.txt?
+
+(Q5.2) What were your greatest concerns before implementing a security.txt? (open text)
+
+(Q5.3) What benefits did you expect before implementing a security.txt? --> (Q6)
+
+
+------------ page: demographics ------------
+
+
+(Q6) Finally, we would kindly ask you to provide some demographic information.
+
+(Q6.1) What is / are your role(s) with regard to the domain we contacted you about?  (multiple choice)
+
+* Business owner / Executive management (e.g. CEO, Managing Director)
+* IT manager / Head of IT
+* Information Security Officer (e.g. CISO, Security Manager)
+* System administrator / DevOps engineer
+* Web developer / Webmaster
+* Marketing or Communications manager
+* Legal or Compliance officer
+* External service provider or consultant
+* Other (please specify) (open text)
+
+* I do not want to answer
+
+(Q6.2) What sector does the organization or business belong to whose domain we sent the invitation to? (single choice)
+
+* Information Technology / Software-, Internet services
+* Finance / Banking / Insurance
+* Healthcare / Pharmaceuticals / Life sciences
+* Education / Research / Non-profit
+* Government / Public sector
+* Retail / E-commerce / Consumer services
+* Manufacturing / Industrial / Engineering
+* Media / Marketing / Creative industries
+* Other (please specify) (open text)
+
+* I do not want to answer
+
+(Q6.3) How many employees does the organization or business have to whose domain we sent the invitation to? (single choice)
+
+* 1-9
+* 10-49
+* 50-249
+* 250-499
+* 500-999
+* 1000-4.999
+* 5.000 or more
+* Other (please specify) (open text)
+
+* I do not want to answer
+
+
+------------ Thank ------------
+
+Thank you!
+
+Thank you very much for taking the time to participate in our online survey.
+
+We really appreciate your support! :)
+
+(Q7) Is there any additional feedback you would like to share with us? (open text) --> (end_interview)
+
+
+------------ End ------------
+
+
+(end_dropout)
+
+Thank you for your interest in our study 
+
+As you did not provide consent to participate in the study, or withdrew your consent during the survey, you may now close the browser window.
+
+The data you entered up to this point will be deleted.
+
+If you left the survey by accident, you can access it again by contacting the lead researcher: anne.hennig@kit.edu
+
+
+(end_interview)
+
+Thank you for completing this questionnaire!
+
+We would like to thank you very much for helping us.
+
+Your answers were submitted, you may close the browser window or tab now.

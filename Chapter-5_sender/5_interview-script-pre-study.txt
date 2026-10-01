@@ -1,0 +1,143 @@
+--- Declaration of Consent --
+
+Let’s get started with the interview right away. First, I’d like to briefly explain our project to you again. Please excuse, if I repeat some parts. For the recording, I need to make sure once again that we have fully explained our project to you.
+
+[[Start recording]]
+
+As mentioned earlier, the goal of our research project is to investigate website manipulations by cybercriminals in greater detail. We are particularly interested in how we can best inform those affected about these incidents. To that end, I will ask you a few questions below.
+
+Based on our experience, the interview will take approximately 15–20 minutes. All information you provide is voluntary, and you may withdraw your consent to participate at any time without giving a reason. You will not face any disadvantages if you choose not to participate. There are no right or wrong answers, we are interested in your personal experiences and opinions.
+
+The interview will be recorded and subsequently transcribed by the members of the research project. The audio files will be deleted afterward. For further scientific analysis of the interview transcripts, any information that could lead to the identification of you or your company will be altered or removed from the text. In scientific publications, interviews will only be cited in excerpts. This ensures that third parties cannot use the resulting overall context of events to identify you or your company. Personal contact information is stored separately from interview data and is inaccessible to third parties. Once the research project is completed, your contact information will be deleted.
+
+If you have any further questions about the project or the use of your data, please feel free to contact me at any time. I will be happy to provide you with my contact information again after the interview.
+
+Before we begin recording, could you please briefly confirm that you agree to the interview under the conditions just explained?
+
+[[Wait for confirmation]]
+
+Great, then we can now begin the interview.
+
+
+--- Interview Questions ---
+
+Q1: First, I would like to note once again which area or role you hold in your company. That was…
+
+a.    Management/Executive Board
+b.    IT & Information Security
+c.    Data Protection
+d.    Other [Free text]
+e.    Don’t know,
+f.    No information provided
+
+Q2: Next, I would like to know which industry your company belongs to.
+
+a.    Free text
+
+Q3: Finally, I would like to know how many employees your company has. Is that…
+a.    Up to 9 employees
+b.    10 to 49 employees
+c.    50 to 249 employees
+d.    More than 250 employees
+
+Q4: Regardless of whether your website has been compromised: Does your company have any experience with IT security incidents? Has your company ever been affected by a cyberattack? Or has there ever been an incident at your company in which your IT systems were attacked?
+
+[[add if applicable: A cyberattack could, for example, be an attack involving malware. Such as ransomware, which encrypts data on a computer. Or spyware used to spy on company data. Perhaps the content of your website was also tampered with. Or there was an attack aimed at overloading your web or email servers (so-called (D)DoS attacks). Perhaps you’ve also been affected by a phishing attack before, for example through social engineering, opening tampered emails, or visiting fake websites.]]
+
+Filter: If the answer is "compromise at website or web server" Q5, otherwise C1
+
+Q5: And do you perhaps also remember how you first became aware of the incident?
+
+[[If there is no spontaneous response or follow-up question, offer suggestions: For example, was it your hosting provider who sent you an email? Did you perhaps receive a letter from the police or another law enforcement agency? Did you perhaps even discover the incident yourself because you were receiving an increased number of spam emails or because traffic on your website was unusually high?]]
+
+Q6: I would now like to switch to the recent incident. As mentioned earlier, our analysis revealed that your website was also compromised.
+
+First, I would like to ask you whether you were already aware of the recent incident before receiving our email?
+
+a. Yes 
+--> How did you find out about it? If applicable, how did it come to your attention within the company? What channels were used to notify you?
+b. No
+c. Don’t know
+d. No answer
+
+Q7: I would also like to discuss with you what communication channel you would prefer for such a notification. Consider, your website were to be compromised by scammers again.
+
+a. Who do you think would be a suitable sender from whom you would expect to receive such information?
+b. What are the pros and cons of the potential senders? [[Discuss here what was previously mentioned as senders]]
+c. What would be an appropriate method of contact or communication channel?
+d. What are the pros and cons of the potential communication channels? [[Discuss here what was previously mentioned as contact methods]]
+e. What would such a notification need to look like for you to consider it credible?
+
+Q8: So far, we have mainly discussed what a notification—an email, a phone call, etc. might look like. Are there also, for example, other communication channels through which you would proactively seek information about such incidents/IT security topics?
+
+[[Add if applicable: For example, have you ever actively searched for such incidents on your hosting providers' website? Have you subscribed to newsletters or do you visit chat rooms where such issues are discussed? Do you talk about this at work or with your friends?]]
+
+Q9: That brings us almost to the end of the interview. To wrap things up, I have a few more questions about the IT security measures in your company and your personal assessment of your IT skills.
+
+Does your company hold an IT security certification, such as ISO 27001 or BSI Grundschutz?
+
+a. Yes --> Q10
+b. No --> Q11
+c. Don't know --> Q11
+d. Don't want to answer --> Q11
+
+Q10: Are there any other IT security measures in place at your company?
+
+[[If free text is not informative, ask about specific measures if necessary]]
+
+Q10.1: For example, do you have written, formal guidelines on IT security or emergency management? For instance, is there a guide for employees on what to do if they detect a virus attack?
+a. Yes
+b. No
+c. I don’t know
+
+Q10.2 For example, do you regularly conduct risk or vulnerability assessments in your company?
+a. Yes
+b. No
+c. I don’t know
+
+Q10.3 Do you train your employees on IT security?
+a. Yes
+b. No
+c. I don’t know
+
+Q10.4 Do you use up-to-date antivirus software?
+a. Yes
+b. No
+c. I don’t know
+
+Q10.5 Do you regularly and promptly install available security updates and patches, or have them installed?
+a. Yes
+b. No
+c. I don’t know
+
+Q10.6 Do you protect your IT systems with a firewall?
+a. Yes
+b. No
+c. I don’t know
+
+Q11: Finally, I would like to ask for your personal assessment of your interaction with technical systems.
+
+"Technical systems" refers to both apps and other software applications as well as complete digital devices (e.g., cell phones, computers, televisions
+
+I will now read out a few statements, and I would like you to tell me, for each one, whether you strongly disagree, mostly disagree, somewhat disagree, somewhat agree, mostly agree, or strongly agree.
+
+< I like to occupy myself in greater detail with technical systems.
+< I like testing the functions of new technical systems.
+< I predominantly deal with technical systems because I have to.
+< When I have a new technical system in front of me, I try it out intensively.
+< I enjoy spending time becoming acquainted with a new technical system.
+< It is enough for me that a technical system works; I don’t care how or why.
+< I try to understand how a technical system exactly works.
+< It is enough for me to know the basic functions of a technical system.
+< I try to make full use of the capabilities of a technical system.
+
+--- Thank you ---
+
+Thank you very much!
+This brings us to the end of the interview. On behalf of the Karlsruhe Institute of Technology and the SECUSO research group, I would like to express my sincere thanks for your participation.
+
+Do you have any final questions or comments you’d like to share with us?
+
+[[Comments]]
+
+I hope you have a wonderful day, and goodbye.

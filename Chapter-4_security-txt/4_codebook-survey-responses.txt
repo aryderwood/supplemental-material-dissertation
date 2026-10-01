@@ -1,0 +1,52 @@
+# Codebook for Qualitative Analysis
+
+## Codes: Reasons against implementing a security.txt-file ##
+* low quality of reports
+* too many reports
+* spam
+* fear of illegal scanning or testing
+* no ressources
+* no expected benefits
+* no need
+* not aware
+* other contact possibilities
+* not planned 
+
+## Codes: Reasons for implementing a security.txt-file ##
+* doesn't hurt
+* centralized reporting channel
+* bug bounty program
+* best practices
+* low effort
+* email raised awareness
+
+## Codes: Concerns ##
+* exposure of sensitive information
+* fear of spam
+* low-quality reports
+* AI-generated reports
+* no budget
+* no incident response process established
+* keeping information up to date
+* extortion
+* no need
+* none
+
+## Codes: Benefits ##
+* Compliance requirements and best practices
+* Centralized and structured communication
+* Reputation and image
+* Timely reporting
+* Valuable external feedback
+* Multiple perspectives
+
+## Codes: Motivation ##
+* cultural change
+* clear organizational benefits
+* incident response processes
+* awareness
+* spam prevention mechanisms
+* nothing
+
+## Feedback ##
+* further feedback by the recipients (open text)

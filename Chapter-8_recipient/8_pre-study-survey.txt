@@ -1,0 +1,366 @@
+--- Welcome ---
+
+We would like to thank you for your willingness to participate in the online survey “Motivation to use DMARC records” conducted by the Institute for Applied Informatics and Formal Description Methods (AIFB) at the Karlsruhe Institute of Technology (KIT), the university in Karlsruhe, Germany. 
+
+We are investigating when and how users would be motivated to implement DMARC. DMARC - Domain-based Message Authentication, Reporting & Conformance - is a protocol for email authentication. No pre-existing knowledge is required. Participants will receive all necessary information in the task description. 
+
+The survey will take about 20 minutes to complete. 
+
+On the next page, we will first inform you about the processing of your personal data. You will then receive detailed instructions for your task. Before proceeding to the survey, we would like to provide you with some further information regarding the payment. Please read them carefully to ensure you understand the procedure and know which parameters must be met to receive your payment. 
+
+At the end of the survey, you will be redirected to the “Prolific” portal to receive payment. You will receive the amount specified in the "Prolific" portal for your participation.
+
+To receive payment, you must complete the research study. We reserve the right to withhold payment for surveys deemed incomplete or showing an obvious lack of effort. As we are interested in your own thoughts and opinions, we also reserve the right to withhold payment for surveys that used AI tools. 
+
+As part of the online questionnaire, you will be asked attention questions to ensure that you complete the research study conscientiously. We will manually check your answers for consistency after you have completed the survey. If you fail to answer the attention check questions correctly or if we identify any other invalid answers, you will not receive a payment. 
+
+If you have any questions or comments about the study or the processing of your data, you can contact us: anne.hennig@kit.edu.
+
+
+--- Data Protection Information ---
+
+In our study, we are investigating users' motivation to implement DMARC records. No pre-existing knowledge is required. We want to understand everyday users' perceptions and investigate factors that motivate them to implement DMARC records. In the following, we provide information about data protection. 
+
+1. Personal Data 
+
+As part of your participation in the study, we will process participants' personal data. According to Art. 4 Nr. 1 of the European General Data Protection Regulation (GDPR), "personal data" means any information relating to an identified or identifiable natural person. Within this study, these are the following pieces of information concerning you: 
+
+- Prolific ID (Note that the ID will only be used for the payment and to ensure you participate in the study only once. The ID will be deleted after the payment has been made.) 
+- self-chosen gender 
+- age (in categories)
+- education
+- occupation
+- experience with technologies and technological affinity
+
+2. Person Responsible 
+
+Responsible for the data processing within the scope of the GDPR, as well as other data protection regulations, is: The Karlsruhe Institute of Technology (KIT), a body governed by public law and represented by President Prof. Dr. Jan S. Hesthaven. 
+
+KIT's Data Protection Officer is: 
+Ass. Jur. Marina Bitmann Address: Kaiserstr. 12, Building 10.11, Room 233, 76131 Karlsruhe Postal address: P.O. Box 6980, 76049 Karlsruhe Phone: +49 721 608 41057
+Fax: +49 721 608 41059
+Email: dsb@kit.edu
+
+3. Purpose of data processing 
+
+KIT processes your personal data solely for specified, unambiguous and legitimate purposes. The purpose of the data processing in the present is to carry out the study "Motivation to implement DMARC records". 
+
+4. Legal basis for data processing 
+
+The legal basis for the processing of your personal data is your consent in accordance with Art. 6, Abs. 1 a) of GDPR. Consent is granted voluntarily. Consent can be revoked at any time with effect for the future. Effect for the future means that a withdrawal of consent does not affect the legality of the processing carried out based on the consent until the revocation. If consent is refused or revoked, participants will face no disadvantages. 
+
+5. Description of data processing 
+
+After you have given your consent to participate, the study will start, and you will be provided with a detailed task description. We will ask you some questions about your existing knowledge of DMARC and your motivation for implementing DMARC on your email server. We will also collect your Prolific ID. The Prolific ID will only be used for payment and to verify your participation. It will be deleted after the payment has been finalized. All data collected during the study will be processed strictly confidentially. Personal data will only be stored and further processed on KIT infrastructure. Data will only be shared with research partners outside of KIT in pseudonymized form. The Prolific ID will be deleted from the dataset once the payment is finalized. Instead, each participant will be given a randomized ID number that is not connected to their Prolific ID. This ensures that the survey data cannot be used to identify you. 
+
+The anonymized research data will be kept for research purposes and will be published in a report, journal article, or presented to interested parties, including, possibly but not exclusively, members of editorial boards or scientific committees. The results of the study are published exclusively in anonymized and/or aggregated form. 
+
+Participation in the study is voluntary. You will not be at a disadvantage if you decide not to participate in the study. Even if you have given your consent to participate, you can cancel your participation at any time, with or without giving reasons. If you wish, the collected data will be deleted in full or in part. This is only possible until your Prolific ID is deleted from the research data. Subsequently, the data cannot be assigned to individual persons anymore. 
+
+6. Recipient 
+
+In principle, your personal data will not be transmitted to third parties. There is no transfer of personal data to third countries outside the EU or the EEA or to an international organization. Automated decision-making, including profiling, is not performed. 
+
+7. Storage time 
+
+The Prolific ID will be deleted after the payment has been finalized. The anonymized research data will be retained for research purposes and will be published in a report or journal article. 
+
+8. Rights 
+
+You have the following rights in relation to personal data concerning you: 
+
+- the right to confirm whether data concerning you is processed and to obtain information about the data processed, to further information on data processing, and to copies of the data (Art. 15 GDPR), 
+- the right to correct or complete inaccurate or incomplete data (Art. 16 GDPR), 
+- the right to immediate deletion of the data concerning you (Art. 17 GDPR), 
+- the right to restrict processing (Article 18 GDPR), 
+- the right to receive the data concerning you and provided by you and to transfer this data to other controllers (Art. 20 GDPR). 
+
+You also have the right to complain to the supervisory authority about the processing of personal data concerning you by the Karlsruhe Institute of Technology (KIT) (Art. 77 GDPR). Supervisory authority within the meaning of Article 51 (1) GDPR on KIT is: 
+
+The State Commissioner for Data Protection and Freedom of Information Baden-Württemberg:
+
+Address: Lautenschlagerstraße 20, 70173 Stuttgart
+Postal address: P.O. Box 10 29 32, 70025 Stuttgart 
+Phone: +49 711 615541 0 
+Fax: +49 711 615541 15 
+Email: poststelle@lfdi.bwl.de
+
+Declaration of Consent
+
+I hereby confirm that I am over 18 years of age and have read and taken note of the above information. I have been informed about the purpose of the study and the processing of my responses. I consent to their processing as described above with my confirmation.
+
+The granting of consent is voluntary. There are no disadvantages if consent is refused or withdrawn. Consent can be withdrawn by terminating the survey at any time during the survey, with effect for the future. Effect for the future means that the withdrawal of consent does not affect the lawfulness of processing the data based on consent before its withdrawal.
+
+Your answers can only be excluded from the data analysis until the payment has been done and your Prolific ID has been disconnected from your data. Depending on when you terminate the survey, we might include some of your answers that you have provided up to this point in our analysis. Following the recommendation of the DFG (Recommendation 7, Safeguarding good scientific practice), all completed and anonymized survey data and research results collected as part of the research project will be stored for up to ten years.
+
+* I have read the informed consent and agree to participate in this study.
+* I do not want to participate in this study.
+
+
+--- Instructions ---
+
+Dear participant,
+
+Thank you for your interest in our research study. Before proceeding, we would like to provide you with a brief task description.
+
+Please imagine that you are at work. You do not need to put yourself in a specific situation – you can use your actual work environment or that of your last job (e.g., as an employee, managing director, or freelancer) as a reference. In this context, you are approached with some information about Domain-based Message Authentication, Reporting & Conformance (DMARC).
+
+DMARC is a protocol for email authentication. Email authentication protocols, verify the identity of the sender of an email. This should prevent fraudulent or deceptive emails, such as spam or phishing, from being delivered to users' inboxes.
+
+Based on the information that you will see on the next page, you have to decide whether you would take any action, e.g., forward the information to the person responsible for your email server infrastructure or implement DMARC yourself if you feel you have the necessary expertise.
+
+After that, you will be asked further questions, e.g., about your perception. Please imagine that you are answering for yourself and not for a fictional person. Finally, we will ask some demographic questions.
+
+
+--- Questions ---
+
+(Q1) Emotional Affect Before (Likert Scale)
+
+At first, we would like to know how you feel.
+
+The following words describe different kinds of feelings and perceptions. Read every item and mark the intensity on the scale. Please indicate the extent to which you have felt this way over the past week. Please answer spontaneously and do not use AI tools or external sources for help – we are interested in your genuine personal assessment.
+
+< active
+< distressed
+< interested
+< excited
+< upset
+< strong
+< guilty
+< scared
+< hostile
+< inspired
+< proud
+< irritable
+< enthusiastic
+< ashamed
+< alert
+< nervous
+< determined
+< attentive
+< jittery
+< afraid
+
+
+--- Intervention: Email Notification Text or Control Text ---
+
+
+(Q2) Behavioral Intent (single choice)
+
+After learning about DMARC, would you intend to react, e.g., implement DMARC if you are in charge of your (company’s) email server or forward this message to a technical person?
+
+Please indicate whether you would intend to take action or not.
+
+* Yes, I intend to take action
+* No, I do not intend to take action
+* Don’t know
+
+(Q3) Explanation Behavioral Intent (open text)
+
+Please explain why you selected this answer option.
+
+Provide reasons that would motivate you to react or explain why you would not consider reacting. Please also provide reasons if you chose that you do not know how to proceed. Write a thoughtful response and do not use AI tools or external sources – we are interested in your genuine personal assessment.
+
+
+(Q4) Feedback Text (open text)
+
+Which information in the text you read on the page before helped you to reach your decision?
+
+What exactly helped you, or what could have been improved to make the text more helpful to you? Especially, please provide reasons if you chose that you do not know how to proceed. Write a thoughtful response and do not use AI tools or external sources – we are interested in your genuine personal assessment.
+
+(Q5) Prior Knowledge (single choice)
+
+Prior to our study, have you ever heard of DMARC?
+
+* Yes
+* No
+* Unsure
+
+(Q6) Prior Knowledge (single choice)
+
+Prior to our study, were you aware that DMARC can help prevent email spoofing?
+
+* Yes
+* No
+* Unsure
+
+(Att1) Attention Check 1
+
+This is an attention check question. Please solve the following math task.
+
+What is 5 + 2? (open text)
+
+(Q7) Emotional Affect After (Likert Scale)
+
+Now we would like to know how you feel.
+
+The following words describe different kinds of feelings and perceptions. Read every item and mark the intensity on the scale. Please indicate the extent to which you have felt this way over the past week. Please answer spontaneously and do not use AI tools or external sources for help – we are interested in your genuine personal assessment.
+
+< active
+< distressed
+< interested
+< excited
+< upset
+< strong
+< guilty
+< scared
+< hostile
+< inspired
+< proud
+< irritable
+< enthusiastic
+< ashamed
+< alert
+< nervous
+< determined
+< attentive
+< jittery
+< afraid
+
+(Q8) Perceived Severity (Likert Scale)
+
+Please rate to what extent the following incidents would be a serious problem to you.
+
+Please answer spontaneously and do not use AI tools or external sources for help – we are interested in your genuine personal assessment.
+
+(Att2) Have my identity stolen by someone *Please select “extremely serious” - this is an attention check*
+< Have my domain been used to send spam or phishing emails
+< Expose my company to an increased risk of spear phishing campaigns
+< Risk that my customers receive a fraudulent message that is sent in my name (e.g., an invoice)
+< Experience reputational loss
+
+(Q9) Response Costs (Likert Scale)
+
+How easy or difficult do you think it would be for you to implement a DMARC record? 
+
+It would be... very difficult > very easy
+
+(Q10) Response Costs (Likert Scale)
+
+If I were to implement a DMARC record for an email server, I would...
+
+Please rate your level of disagreement or agreement with the following statements. Please answer spontaneously and do not use AI tools or external sources for help – we are interested in your genuine personal assessment.
+
+< Make a mistake when implementing DMARC and shutdown our email server
+< Spend a lot of time implementing DMARC
+< Feel more anxious about not having implemented DMARC already
+< Implementing DMARC requires me to learn new skills
+
+(Q11) Response Efficacy (Likert Scale)
+
+Please rate your level of disagreement or agreement with the following statement: 
+
+Please answer spontaneously and do not use AI tools or external sources for help – we are interested in your genuine personal assessment
+
+< Implementing a DMARC record will protect me from negative incidents.
+
+(Q12) Perceived Vulnerability (Likert Scale)
+
+As a result of missing DMARC, how likely or unlikely do you think you are to experience the following incidents?
+
+Please answer spontaneously and do not use AI tools or external sources for help – we are interested in your genuine personal assessment.
+
+< Have my domain been used to send spam or phishing emails
+< Risk that my customers receive a fraudulent message that is sent in my name (e.g., an invoice)
+< Expose my company to an increased risk of spear phishing campaigns
+< Experience reputational damage
+(Att3) Have my identity stolen by someone *Please select “somewhat likely” - this is an attention check*
+
+(Q13) Self-Efficacy (Likert Scale)
+
+Please rate your level of disagreement or agreement with the following statements.
+
+Please answer spontaneously and do not use AI tools or external sources for help – we are interested in your genuine personal assessment.
+
+< I am uncertain I have the knowledge to implement DMARC successfully
+< I doubt I have the ability to implement DMARC successfully
+< I am concerned about whether I have enough ability to implement DMARC successfully
+< I can handle the implementation of DMARC
+
+(Q14) Affinity for Technological Interaction (Likert Scale)
+
+In the following, we will ask you about your interaction with technical systems. The term “technical systems” refers to apps and other software applications, as well
+as entire digital devices (e.g., mobile phone, computer, TV, car navigation).
+
+Please indicate the degree to which you agree/disagree with the following statements. Please answer spontaneously and do not use AI tools or external sources for help – we are interested in your genuine personal assessment.
+
+< I try to understand how a technical system exactly works.
+< I try to make full use of the capabilities of a technical system.
+< I like testing the functions of new technical systems.
+< I like to occupy myself in greater detail with technical systems.
+< It is enough for me to know the basic functions of a technical system.
+< I predominantly deal with technical systems because I have to.
+< When I have a new technical system in front of me, I try it out intensively.
+(Att4) This item is to check your attention. *Please select “largely disagree” - this is an attention check*
+< I enjoy spending time becoming acquainted with a new technical system.
+< It is enough for me that a technical system works; I don’t care how or why.
+
+(Q15) Demographics (single choice)
+
+(Q15.1) How old are you? 
+
+* 18-20
+* 21-25
+* 26-30
+* ...
+* > 80
+
+* prefer not to say
+
+(Q15.2) What describes your current employment status best?
+
+* Employed full-time
+* Employed part-time
+* Unemployed and on the lookout
+* Unemployed and not on the lookout
+* Student
+* Retired
+* Homemaker
+* Self-employed
+* Incapacitated for work
+* Other, namely: (open text)
+
+* prefer not to say
+
+(Q15.3) What is your highest degree of education?
+
+* School student
+* High School Diploma
+* Bachelor's Degree
+* Master's Degree
+* Ph.D. or higher
+* Other, namely: (open text)
+
+* prefer not to say
+
+(Q15.4) With which gender do you identify most?
+
+* women
+* men
+* non-binary
+* I would like to self-describe: (open text)
+
+* prefer not to say 
+
+(Q15.5) Have you ever worked in or studied in a computer related field (Computer Science, IT support, etc.)
+
+* Yes
+* No
+
+* prefer not to say
+
+
+--- Thank you ---
+
+Thank you for completing this questionnaire!
+
+We would like to thank you very much for your help.
+
+Your answers were submitted. If you click on "Back to Prolific" or "Next", you will be redirected you to Prolific to receive your payment.
+
+Please remember:
+We will manually check your answers for consistency after you have completed the survey.
+
+We reserve the right to withhold payment for surveys deemed incomplete or showing an obvious lack of effort. As we are interested in your own thoughts and opinions, we also reserve the right to withhold payment for surveys that used AI tools.
+
+As part of the online questionnaire, you were asked attention questions to ensure that you completed the research study conscientiously. If you failed to answer the attention check questions correctly, or if we identify any other invalid answers, you will not receive payment.

@@ -1,0 +1,122 @@
+Codebook for Qualitative and Quantitative Analysis
+
+[S] Subject of Notification (multiple choice):
+* compliance issue
+* compromise
+* misconfiguration
+* other
+* unknown
+
+Description of Subject of Notification (open text):
+* concrete description of the subject, e.g., name of the vulnerability investigated 
+
+[R] Recommendation (multiple choice):
+* related to (tool) support
+* related to incentives
+* related to notification channel
+* related to notification content
+* related to recipient
+* related to sender
+* related to study design
+* other
+* unknown
+
+[Rs] Sender of the Notification (multiple choice):
+* CERT international
+* CERT national
+* other governmental entity
+* Google Safebrowsing
+* Service Provider (e.g. Internet Service Provider (ISP) or Hosting Provider)
+* other industry entity
+* non-profit organization
+* individual Person
+* researcher (undefined)
+* individual CS researcher
+* individual Law researcher
+* university CS group
+* university Law group
+* other
+* unknown
+
+Results Sender (open text):
+* concrete results with respect to the sender
+
+[Rr] Recipient of the Notification:
+* CERT international
+* CERT national
+* Google Safebrowsing
+* Hosting Provider / abuse contact
+* website or system operator / device owner
+* other
+* unknown
+
+Results Recipient (open text):
+* concrete results with respect to the recipient
+
+[Rch] Notification Channel:
+* Customer Account Notification (e.g. Google Search Console) 
+* E-Mail
+* Letter
+* Phone
+* Social Media
+* other
+* unknown
+
+Results Notification Channel (open text):
+* concrete results with respect to the notification channel
+
+[Rco] Notification Content (open text):
+* factors relatad to notification content that were investigated (e.g., amount of information, language, etc.)
+
+Results Notification Content (open text):
+* concrete results with respect to the content of the notification that was sent 
+
+[Ra] Type of Additional Support:
+* no additional support
+* personal / customer support
+* plugin / add-on
+* demonstrator website
+* website / FAQ
+* report (e-mail)
+* report (website)
+* other
+* unknown
+
+Results (Tool) Support (open text):
+* concrete results with respect to the additional supportive materials provided 
+
+[Ri] Incentives/Consequences:
+* no incentives provided
+* legal incentives provided
+* reputational incentives provided
+* technical incentives provided (e.g. quarantine)
+* other
+* unknown
+
+Results Incentives (open text):
+* concrete results with respect to incentive
+
+[O] Open Questions (open text):
+* open questions or future work that is raised in the paper
+
+[D] Descriptives:
+* Sample Size (open text):
+** size of the sample investigated in the paper
+
+* Feedback of Recipients:
+** interviews
+** survey
+** other
+** unknown
+** no feedback
+
+* Type of Analysis (open text):
+** type of (statistical) analysis used in the paper
+
+* Study Material Provided:
+** none provided
+** artifact (e.g. code for tool)
+** notification
+** survey / interview guidelines
+** other
+** unknown

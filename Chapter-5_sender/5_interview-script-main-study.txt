@@ -1,0 +1,79 @@
+Interview Guideline for Main Study Interviews
+
+Ok, then I will now start the recording.
+
+[[Start recording]]
+
+We will start the interview right away. First, I would like to explain our procedure to you once again. I apologize if I repeat some parts of our previous conversation in the following. For the record, I would like to ensure once again that we have provided you with comprehensive information about our project.
+As already mentioned, the aim of our research project is to inform website owners about manipulations by cybercriminals on their websites. We are particularly interested in why you have not yet been able to solve the problem. In the following, I will ask you a few questions about this.
+From our experience, the interview will take about 5-10 minutes. All your answers are voluntary, and you can withdraw your consent to participate at any time without giving any reason. You will not suffer any disadvantages if you do not take part in the interview. There are no right or wrong answers, we are interested in your personal experiences and your personal opinion.
+The interview will be recorded and afterwards transcribed by the research team. The audio files will then be deleted. For further scientific analysis of the interview texts, all personal information that could lead to your person or your company being identified will be changed in or removed from the text. In scientific publications, interviews are only quoted in excerpts. In this way, we ensure that your individual statements cannot lead to the identification of your person or your company. Personal contact information will be stored separately from interview data and will not be accessible to third parties. Your contact information will be automatically deleted after the end of the research project. 
+
+If you like, I can send you a detailed privacy policy by email afterwards.
+
+
+[[waiting for response]]
+
+If you have any questions about the project or the use of your data, you can contact me at any time. I will be happy to provide you with my contact information again after the interview.
+
+Can you please briefly confirm for the record that you agree to the interview under the conditions just explained?
+
+[[waiting for response]]
+
+--- Questions ---
+
+Q1: Email received
+* Have you seen/received the email?
+** If not: Why did you not receive the email / what could have been the reason? Do you have suggestions for improvement?
+* Did you receive a notification about the problem from another person? 
+** If yes: By Whom? Why? Content?
+
+Q2: Email not read
+* Did you also read the email? 
+** If not: Why did you not read the email? What could have been the reason? Do you have suggestions for improvement?
+
+Q3: Email read but did not find it relevant enough to take any actions
+* Did you find the content of the email relevant enough to deal with it further? 
+** If not: Why not? What should have been different? Do you have suggestions for improvement?
+
+Q4: Email was relevant enough to deal with further, but did not understand the urgency
+* Did you understand the risk described? 
+** If not: What was unclear? What should have been different? Do you have suggestions for improvement?
+* Did you try to find help? 
+** If yes - where? To what extent was this helpful? Do you have suggestions for improvement?
+** If an agency or external service provider was involved: Why could the problem not be remediated?
+* Did you try to find information on the website named in the email? 
+** If yes: To what extent helpful? What should have been different? Do you have suggestions for improvement?
+[[If necessary explain the risk now]]
+
+Q5: Understood the risk but could not reproduce
+* Were you able to reproduce the hack? Was the procedure for reproducing the hack clear to you? 
+** If not: What was unclear? What should have been different? Do you have suggestions for improvement?
+* Did you try to find help? 
+** If yes - where? To what extent was this helpful? Do you have suggestions for improvement?
+** If an agency or external service provider was involved: Why could the problem not be remediated?
+* Did you try to find information on the website named in the email? 
+** If yes: To what extent helpful? What should have been different? Do you have suggestions for improvement?
+[[If they told that they used a malware scanner which did not find anything suspicious, ask, which software they used]]
+
+Q6: Understood the risk but remediation was unclear
+* Was the solution to the problem clear to you? 
+** If not: What was unclear? What should have been different? Do you have suggestions for improvement?
+* Did you try to find help? 
+** If yes - where? To what extent was this helpful? Do you have suggestions for improvement?
+** If an agency or external service provider was involved: Why could the problem not be remediated?
+* Did you try to find information on the website named in the email? 
+** If yes: To what extent helpful? What should have been different? Do you have suggestions for improvement?
+[[If they told that they used a malware scanner which did not find anything suspicious, ask, which software they used]]
+[[If necessary explain solution now]]
+
+Q7: Hack is currently being fixed or has been fixed in the meantime 
+* Could you briefly describe how you plan to remediate the hack? Or how you remediated it?
+
+--- Gratitude and Final Comments ---
+
+Thank you very much! That brings us to the end of the questionnaire. On behalf of the Karlsruhe Insitute of Technology, I would like to thank you very much for your participation. Finally, do you have any questions or comments that you would like to share with us?
+
+[[Comments]]
+
+Then I wish you a pleasant day and goodbye.

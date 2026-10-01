@@ -1,0 +1,47 @@
+# Codebook for Qualitative Survey Responses
+
+## Codes: Explanation behavioral intention (only if no intention to react or do not know) ##
+* n/a: answer not helpful
+* more time
+* not enough technical knowledge
+* missing information
+* email might be scam
+* more information
+* not useful
+* helpful
+* email might be scam
+* already implemented
+* verifying legitimacy
+* not applicable in their circumstances
+* no need to use it
+* no guidance
+
+
+## Codes: Feedback on the text ##
+* positive: explanation clarifies risk
+* positive: clear and easy explanation
+* positive: link to tool / further information helpful
+* positive: information on sender
+* positive: explanation increases self-efficacy
+* positive: optional links
+* positive: technical definition
+* positive: no technical knowledge required
+* positive: no changes needed
+* positive: verification easy
+* positive: friendly tone
+* improve: guidance on implementation missing
+* improve: more context information needed
+* improve: official references
+* improve: email not trustworthy
+* improve: definition requirement or recommendation
+* improve: more colloquial tone
+* improve: clarification on benefits
+* improve: no authority to decide
+* improve: link
+* improve: benefits for employees
+* n/a: answer not helpful
+* n/a: legitimacy of email not verifiable
+* n/a: knowledge about DMARC
+* n/a: text did not affect decision
+* n/a: misconception
+* n/a: tone

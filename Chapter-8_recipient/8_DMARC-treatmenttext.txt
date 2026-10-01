@@ -1,0 +1,51 @@
+To: yourname@yourdomain.com
+
+From: anne.hennig@kit.edu
+
+Subject: [DMARC Missing] Your domain yourdomain.com is missing a DMARC record
+
+Greetings,
+
+We are researchers at the university of Karlsruhe in Germany, the Karlsruhe Institute of Technology (KIT). As part of a study on email security and domain protection, we are identifying domains that are missing DMARC (Domain-based Message Authentication, Reporting, and Conformance) records. With our notification, we want to inform you that your domain is missing a valid DMARC record.
+
+# What is the issue?
+While checking the most visited domains [1], we have found that you are not using DMARC records for the following domain(s):
+- yourdomain.com
+
+# What is the risk?
+To protect email communication from spam, phishing, and specifically email spoofing, DMARC should be implemented.
+
+If DMARC is not implemented, a malicious actor could potentially use your domain (e.g., yourdomain.com) or subdomain (e.g., subdomain.yourdomain.com) as the sender address to send fraudulent messages in your name. This means, for example, that an attacker can use youremail@fraud.yourdomain.com to send a fake invoice to your customers. Sending such emails can damage your reputation and harm your customers. This can also result in your employees receiving phishing emails from your domain. Receiving such emails can make it easier for attackers to steal sensitive information.
+
+# What should I do?
+We recommend implementing DMARC to provide an additional layer of protection against email spoofing and phishing attacks. This will help prevent others from impersonating your domain and ensure that only authorized emails are delivered to your employees or your customers' inboxes.
+# Where do I find help?
+You can use our tool to check your DMARC records. 
+To use the tool, enter "dmarc-scanner.secuso.org" in your browser. You can also use the direct link: https://dmarc-scanner.secuso.org
+
+You can also find more information on how to configure DMARC correctly in the RFC [2]. Furthermore, you can contact your DNS hosting provider for instructions on how to configure DMARC correctly.
+
+Best regards,
+Anne Hennig
+
+--
+
+Karlsruhe Institute of Technology (KIT)
+Institute of Applied Informatics and Formal Description Methods (AIFB)
+Research Group Security • Usability • Society (SECUSO)
+Anne Hennig, M.A. 
+Research Associate
+
+Kaiserstr. 89
+Kollegiengebäude am Kronenplatz (Building 05.20)
+76133 Karlsruhe, Germany
+
+E-Mail: anne.hennig@kit.edu
+
+Registered Office
+Kaiserstraße 12, 76131 Karlsruhe
+
+KIT – The University in the Helmholtz-Association
+
+[1] Tranco lists: https://tranco-list.eu/
+[2] RFC 7489: https://www.rfc-editor.org/rfc/rfc7489

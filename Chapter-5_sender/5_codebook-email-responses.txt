@@ -1,0 +1,65 @@
+# Codebook email responses
+ 
+## Theme: general information ##
+
+variable: GI_1 
+> category: ID
+> explanation: ID for the response
+> code(s): integer
+> example: --
+
+variable: GI_2 
+> category: response to notification
+> explanation: The time when a response by the recipient was sent.
+> code(s): initial notification / reminder
+> example: --
+
+variable: GI_3
+> category: response to sender
+> explanation: The sender from which the initial notification was sent and the response was received.
+> code(s): KIT / CERT / GoDaddy
+> example: --
+
+variable: GI_4
+> category: response type
+> explanation: The notification channel that was used for the response.
+> code(s): email / phone
+> example: --
+
+## Theme: reasons for lack of remediation ##
+
+Variable: R_1 - R_5
+> category: reasons
+> explanation: As serval reasons were presented for some of the responses, each reason was coded in a separate variable.
+> code(s): could not relate to notification / not aware / website owner did not take care / could not reproduce the problem / no technical expertise / already remediated / website not used anymore / not an issue / legacy software
+> example: e.g. not aware: the website owner was not aware of the hacking prior to the notification / no technical expertise: the website owner clearly mentioned that they lack the technical expertise to remediate the issue / already remediated: the website owners thought the problem was already remediated / legacy software: the website runs on legacy software
+
+## Theme: sentiment analysis ##
+
+Variable:S_1
+> category: tone
+> explanation: The overall tone of the response e-mail. Only use one code, if there seem to be contradicting tones (e.g. friendly and annoyed), decide which one is most prominent.
+> code(s): (rather) neutral / (rather) thankful / (rather) friendly / (rather) annoyed / (rather) angry / hostile / other
+> example: e.g. neutral: The response is neither remarkably friendly nor angry, the text contains mainly a response or a short explanation (e.g. "The problem persists and there is nothing I can do about it.") / thankful: The outstanding characteristic of the response is that the respondent seems to be positively surprised and thankful that someone brought this to her/his attention (e.g. "Wow, thanks, I have not thought about this before.") / friendly: While the sender might not be remarkably thankful, the tone of the response is noticeable friendly. She/He might brought up some critique, but this is framed as suggestion for improval. (e.g. "That's really kind, I guess you can help many people with that.") / irritated: The recipient is not remarkably annoyed, but expresses some irritation. The tone is rather neutral than friendly, but there is no outstanding annoyance or anger noticeable (e.g. "I was kind of irritated about your e-mail. How did you detect the problem?" / annoyed: The recipient seems to be annoyed by the e-mail or the reminder. The response is not outstandingly angry or hostile, but one can notice by the choice of words that she/he does not want to receive further e-mails (e.g. "The first e-mail was fine, but the second is just annoying. Pleae stop sending me those messages." / angry: The recipient seems to be angry about the notification. She/He brings up legal consequences and clearly indicated that she/he does not want to be contacted again. While she/he might indicate (legal) consequences, no actions were taken (e.g. "These message is stupid. I never allowed you to contact me. This is not allowed and I will take legal actions.") / hostile: The recipients seems to be outraged and threatens the sender with concrete actions. There might also have been some formal complaint, e.g. to dean of the faculty or some external complaints office. The recipient uses (several) exclamation marks to emphasize her/his anger or even uses abusive words (e.g. "This is scandalous, I never received any such messages before. Immediately delete my data, you stupid researcher! I will file an official complaint!") / other: open, anyhing else that is not named before
+
+Variable: S_2
+> category: content
+> explanation: The content of the response e-mail. If several codes apply, choose the most pre-dominant one. If several codes apply equally, seperate them with semicolon. Note: Dissent is rather disagreeing, more upfront than a question, not really a question included (something like: "You were wrong, I did not configure anything wrong" rather than "I would see it differently, but maybe I am wrong, so what is your opinion on that?")
+> code(s): explanation / false positive / question / request for help / feedback / expressing thank / complaint / authenticating sender / authenticating message / other
+> example: e.g. explanation: The recipient just wants to inform the sender of the notification why she/he has not taken action or what kind of action they took. There is no further feedback, the purpose of the e-mail seems only to be the response (e.g. "I have disable SSHFP records.") / dissent: The recipients dissents with the problem described in the notification, maybe they use a different setting or the problem is just not relevant for them (e.g. "We have a different setting, the problem you described does not apply to us.") / question: The recipient seems to be interested in further information and raises a question (e.g. "Intersting, I have never thougt about that. Can you explain how you found my website?") / request for help: Instead of asking a general question, the recipient asks for help with a specific setting (e.g. "I tried this, but it didn't show me anything wrong. Can you please help and tell me, what the problem is?") / feedback: The main purpose of the response seems to be raising some issues they encountered and make some proposals on how to improve the notification (e.g. "Thanks for your notification, but it would have been good if you used another e-mail address.")  / expressing thank: The main purpose seems to just thank the sender of the notification (e.g. "Many thanks for the notification, we will forward it to the person responsible.") / complaint: The main purpose of the response was complaining either about the message or the motivation of the senders. (e.g. "I don't think your motivation is legitimate. Please do not send me any further e-mails." / authenticating sender: The main purpose of the notification was to authenticate the sender of the notification (e.g. "Is this email actually sent from my hosting provider?") / authenticating message: The main purpose of the notification was to authenticate the content of the notification (e.g. "Is this a real e-mail?") /other: open, anything that is not named before
+
+## Theme: feedback ##
+
+Variable: F_1
+> category: feedback_improvement
+> explanation: Feedback mentioned in the response to improve further notifications. If several improvements are mentioned, each are seperated by semikolon
+> code(s): open
+> example: --
+
+## Theme: other ##
+
+Variable: OTHER
+> category: other
+> explanation: Other information related to the response that were deemed intersting (e.g., if website owners describe how they felt).
+> code(s): open
+> example: --

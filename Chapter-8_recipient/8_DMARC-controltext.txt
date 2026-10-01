@@ -1,0 +1,11 @@
+DMARC, or Domain-based Message Authentication, Reporting and Conformance, is an email authentication protocol. It helps email domain owners to protect their domain from unauthorized use, commonly known as email spoofing. The main goal of implementing DMARC is to protect a domain from being used in business email compromise attacks, phishing emails and email scams.
+
+DMARC extends two existing email authentication mechanisms, called Sender Policy Framework (SPF) and DomainKeys Identified Mail (DKIM). DMARC allows the owner or the administrator of a domain to publish a policy in their Domain Name System (DNS) records. The DMARC policy allows a sender's domain to indicate that their email messages are protected by SPF and/or DKIM. The policy also specifies what the receiving mail server should do if neither of those authentication methods passes – such as to reject the message or quarantine it. The policy can also specify how an email receiver can report back to the sender's domain about messages that pass and/or fail.
+
+These policies are published in the public DNS as text records. Once the DMARC entry is published, any receiving email server can check if the incoming email is valid based on the instructions published by the domain owner or administrator in the DNS record. If the email passes this check, it is considered trustworthy and will be delivered to the users' inbox. If the email fails the check the email could be delivered, quarantined (i.e., sent to spam) or rejected, depending on the instructions specified in the DNS record.
+
+DMARC does not directly decide whether or not an email is spam or otherwise fraudulent. However, implementing DMARC may improve the deliverability of messages from legitimate senders.
+
+DMARC is defined in the Internet Engineering Task Force's published document RFC 7489, dated March 2015, as "Informational". 
+
+Source: https://en.wikipedia.org/wiki/DMARC, Text modified to increase readability
